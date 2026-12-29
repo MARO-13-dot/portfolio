@@ -58,31 +58,4 @@ export const projects: Project[] = [
     features: ['Flask Backend', 'REST Endpoints', 'JSON Data', 'Product Management', 'Order Handling'],
     github: 'https://github.com/MARO-13-dot/web_car',
   },
-  {
-    id: 'movies-app',
-    title: 'Movies App',
-    description:
-      'A modern movie browsing application built with Flutter and integrated with a movie API to display dynamic movie data, cast info, and ratings.',
-    tags: ['Flutter', 'Dart', 'REST API'],
-    category: 'flutter',
-    features: ['API Integration', 'Movie Browsing', 'Dynamic Data', 'Responsive UI'],
-  },
-  {
-    id: 'quiz-app',
-    title: 'Quiz Application',
-    description:
-      'An interactive quiz application that delivers questions dynamically and provides a smooth, engaging user experience with instant feedback.',
-    tags: ['Flutter', 'Dart', 'APIs'],
-    category: 'flutter',
-  },
-  {
-    id: 'pharaoh-ai',
-    title: 'Pharaoh AI',
-    description:
-      'An AI-powered educational mobile application designed to help users explore and learn about Ancient Egyptian history through an intelligent conversational experience.',
-    tags: ['Flutter', 'AI', 'APIs'],
-    category: 'ai',
-    features: ['AI Conversations', 'Historical Content', 'Mobile First', 'Smart Responses'],
-    badge: 'Graduation Project',
-  },
 ];
