@@ -13,14 +13,22 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    id: 'movies-app',
-    title: 'Movies App',
+    id: 'finora',
+    title: 'Finora',
     description:
-      'A modern movie browsing application built with Flutter and integrated with a movie API to display dynamic movie data, cast info, and ratings.',
-    tags: ['Flutter', 'Dart', 'REST API'],
+      'A personal finance app for tracking income and expenses, setting a monthly budget per category, and reading your spending in charts. Firebase Auth for accounts, everything else stored on the device.',
+    tags: ['Flutter', 'Dart', 'Firebase', 'BLoC', 'SQLite'],
     category: 'flutter',
-    features: ['API Integration', 'Movie Browsing', 'Dynamic Data', 'Responsive UI'],
-    github: 'https://github.com/MARO-13-dot',
+    features: [
+      'Seven feature modules',
+      'Firebase Auth',
+      'SQLite local store',
+      'Pie and bar charts',
+      'Theme and currency settings',
+    ],
+    github: 'https://github.com/MARO-13-dot/Personal-Finance-Manager',
+    featured: true,
+    badge: 'Main project',
   },
   {
     id: 'german-learning',
@@ -29,16 +37,7 @@ export const projects: Project[] = [
       'A mobile application designed to help users learn German vocabulary through a simple, clean, and interactive interface.',
     tags: ['Flutter', 'Dart'],
     category: 'flutter',
-    github: 'https://github.com/MARO-13-dot',
-  },
-  {
-    id: 'quiz-app',
-    title: 'Quiz Application',
-    description:
-      'An interactive quiz application that delivers questions dynamically and provides a smooth, engaging user experience with instant feedback.',
-    tags: ['Flutter', 'Dart', 'APIs'],
-    category: 'flutter',
-    github: 'https://github.com/MARO-13-dot',
+    github: 'https://github.com/MARO-13-dot/learn_german',
   },
   {
     id: 'loan-calculator',
@@ -47,7 +46,7 @@ export const projects: Project[] = [
       'A clean financial calculator application that allows users to calculate loan values and monthly payments through an intuitive interface.',
     tags: ['Flutter', 'Dart'],
     category: 'flutter',
-    github: 'https://github.com/MARO-13-dot',
+    github: 'https://github.com/MARO-13-dot/loan_task',
   },
   {
     id: 'car-dealership',
@@ -57,7 +56,24 @@ export const projects: Project[] = [
     tags: ['Python', 'Flask', 'HTML', 'CSS', 'JavaScript'],
     category: 'web',
     features: ['Flask Backend', 'REST Endpoints', 'JSON Data', 'Product Management', 'Order Handling'],
-    github: 'https://github.com/MARO-13-dot',
+    github: 'https://github.com/MARO-13-dot/web_car',
+  },
+  {
+    id: 'movies-app',
+    title: 'Movies App',
+    description:
+      'A modern movie browsing application built with Flutter and integrated with a movie API to display dynamic movie data, cast info, and ratings.',
+    tags: ['Flutter', 'Dart', 'REST API'],
+    category: 'flutter',
+    features: ['API Integration', 'Movie Browsing', 'Dynamic Data', 'Responsive UI'],
+  },
+  {
+    id: 'quiz-app',
+    title: 'Quiz Application',
+    description:
+      'An interactive quiz application that delivers questions dynamically and provides a smooth, engaging user experience with instant feedback.',
+    tags: ['Flutter', 'Dart', 'APIs'],
+    category: 'flutter',
   },
   {
     id: 'pharaoh-ai',
@@ -67,8 +83,6 @@ export const projects: Project[] = [
     tags: ['Flutter', 'AI', 'APIs'],
     category: 'ai',
     features: ['AI Conversations', 'Historical Content', 'Mobile First', 'Smart Responses'],
-    github: 'https://github.com/MARO-13-dot',
-    featured: true,
     badge: 'Graduation Project',
   },
 ];
