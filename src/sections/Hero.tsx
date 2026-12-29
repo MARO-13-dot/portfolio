@@ -6,7 +6,7 @@ import { GithubIcon, LinkedinIcon } from '../components/GithubIcon';
 
 const GITHUB_URL = 'https://github.com/MARO-13-dot';
 const LINKEDIN_URL = 'https://www.linkedin.com/in/munir-hassan-31a5b3358';
-const EMAIL = 'munirmohamed@example.com';
+const EMAIL = 'munirmohamed.dev@gmail.com';
 
 const techBadges = [
   { label: 'Flutter', color: 'bg-cyan-500/10 border-cyan-500/30 text-cyan-400' },
