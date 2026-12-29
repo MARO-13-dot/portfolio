@@ -214,7 +214,7 @@ export const Hero: React.FC = () => {
                 <ArrowRight size={16} />
               </Button>
               <a
-                href="/cv.pdf"
+                href={`${import.meta.env.BASE_URL}cv.pdf`}
                 download
                 className="inline-flex items-center gap-2 px-8 py-4 text-base font-semibold rounded-xl bg-transparent border border-slate-700 text-slate-200 hover:border-violet-500 hover:text-violet-400 hover:bg-violet-950/30 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-300"
               >
