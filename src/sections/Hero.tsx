@@ -292,7 +292,7 @@ export const Hero: React.FC = () => {
                 <div className="absolute inset-0 rounded-3xl glow-primary animate-pulse-glow opacity-40" />
                 <div className="relative z-10 rounded-3xl overflow-hidden border-2 border-violet-800/40 animate-float shadow-2xl shadow-violet-950/50">
                   <img
-                    src="/munir.jpg"
+                    src={`${import.meta.env.BASE_URL}munir.jpg`}
                     alt="Munir Mohamed — Junior Flutter Developer"
                     className="w-72 h-96 object-cover object-top"
                     loading="eager"
