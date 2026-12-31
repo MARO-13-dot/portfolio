@@ -26,7 +26,7 @@ export const projects: Project[] = [
       'Pie and bar charts',
       'Theme and currency settings',
     ],
-    github: 'https://github.com/MARO-13-dot/Personal-Finance-Manager',
+    github: 'https://github.com/MARO-13-dot/finora',
     featured: true,
     badge: 'Main project',
   },
